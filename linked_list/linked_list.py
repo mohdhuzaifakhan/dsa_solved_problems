@@ -32,10 +32,10 @@ class LinkedList:
         
 
 
-linked_list = LinkedList()
-linked_list.add_node_at_front(4)
-linked_list.add_node_at_front(1)
-linked_list.add_node_at_front(2)
-linked_list.add_node_at_front(3)
-linked_list.print_list()
+# linked_list = LinkedList()
+# linked_list.add_node_at_front(4)
+# linked_list.add_node_at_front(1)
+# linked_list.add_node_at_front(2)
+# linked_list.add_node_at_front(3)
+# linked_list.print_list()
 
